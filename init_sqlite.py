@@ -214,7 +214,7 @@ def main():
 
     conn.commit()
 
-    print(f"Base créée : {DB_PATH}")
+    print("Base créée : db.db")
     for t in ["characters", "rarities", "items", "scores", "monsters",
               "waves", "difficulties", "save_data"]:
         count = cur.execute(f"SELECT COUNT(*) FROM {t}").fetchone()[0]

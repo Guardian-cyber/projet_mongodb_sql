@@ -17,7 +17,7 @@ def get_connection():
     return conn
  
  
-@dataclass
+@dataclass  
 class CharacterDB:
     name: str
     hp: int
